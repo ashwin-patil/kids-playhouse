@@ -1,0 +1,10 @@
+{
+  "name": "Story Safari",
+  "shortName": "Story Safari",
+  "description": "Read adventures, solve cases and make your own books.",
+  "ages": "5-8",
+  "topics": ["Reading", "Vocabulary", "Writing"],
+  "themeColor": "#C2432A",
+  "backgroundColor": "#C2432A",
+  "order": 4
+}

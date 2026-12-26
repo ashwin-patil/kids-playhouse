@@ -1,0 +1,10 @@
+{
+  "name": "Bamboo Beats",
+  "shortName": "Bamboo Beats",
+  "description": "Learn an 8-note tongue drum, from the first tap to whole songs.",
+  "ages": "4-8",
+  "topics": ["Music", "Rhythm", "Listening"],
+  "themeColor": "#1F6B4A",
+  "backgroundColor": "#1F6B4A",
+  "order": 3
+}

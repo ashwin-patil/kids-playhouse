@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+.DS_Store
+__pycache__/
+*.log
+tools/e2e/shots/
+tools/quest-bank/bank_*.json

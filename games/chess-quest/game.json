@@ -1,0 +1,10 @@
+{
+  "name": "Chess Friends Quest",
+  "shortName": "Chess Quest",
+  "description": "Spot secret patterns, solve mazes and rescue your friends.",
+  "ages": "5-7",
+  "topics": ["Chess", "Patterns", "Memory"],
+  "themeColor": "#5A1F55",
+  "backgroundColor": "#5A1F55",
+  "order": 2
+}

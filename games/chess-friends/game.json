@@ -1,0 +1,10 @@
+{
+  "name": "Chess Friends",
+  "shortName": "Chess",
+  "description": "Meet the chess pieces and learn to play, one island at a time.",
+  "ages": "5-6",
+  "topics": ["Chess", "Logic", "Tracing"],
+  "themeColor": "#34B6C6",
+  "backgroundColor": "#34B6C6",
+  "order": 1
+}

@@ -1,0 +1,33 @@
+# Notes for coding agents
+
+Plain HTML, CSS and JavaScript. No framework, bundler or runtime dependency. Keep it that way unless asked.
+
+- Run `npm test` after any change and `npm run dev` to look at it.
+- Never edit `dist/`; it is generated.
+- A game is one folder in `games/` with `game.json`, `index.html` and `icons/`. Start one with `npm run new`.
+- Put code in `shared/` only when two games use it. Changing `shared/chess/` affects both chess games, so test both.
+- No inline `<script>` and no files from other sites. The security policy in `site/_headers` blocks both, and other sites fail offline.
+- All games share one origin. Start every localStorage key with the game's id. The chess games use `chessfriends1` and `chessfriendsquest1`: do not rename them, or children lose their progress. New fields need defaults for old saves.
+- `window.claude` exists only when a game runs as a Claude artifact. Always check for it.
+
+## For the children (ages 5 to 7)
+
+- Short spoken-style sentences, read aloud. A child who cannot read must be able to play.
+- Touch targets of 48px or more. Taps and drags both work.
+- Mistakes get a kind explanation and another try. No lives lost for good, no broken streaks, no time pressure.
+- No ads, outside links, tracking or requests for personal details. A first name stays on the device.
+- Respect `prefers-reduced-motion`.
+- Original characters only.
+
+## Bamboo Beats
+
+- The drum has 8 notes: low 5, low 6, 1, 2, 3, 5, 6, high 1. There is no 4 or 7, so every tune must do without them. Songs that swap notes are marked `way: 1`.
+- Song text format is explained at the top of `content.js`. Use only traditional tunes that are out of copyright.
+- The numbers and their places in `music.js` (`RING`) copy the real drum. Do not reorder them.
+
+## Story Safari
+
+- This one is for children who already read. It is the exception to the read-aloud rule: nothing is spoken unless the child taps a word or the speaker.
+- Stories live in `stories.js`; pictures are drawn from sprite text by `art.js` (`name:outfit:mood@x,size`). `npm test` checks that every page can be reached, treasure words are in the text and each question has one right answer.
+- Stories and characters are original. Do not add characters from shows, toys or books.
+- Keep story ids: finished stories and stickers are saved under them in `games.story-safari`.
