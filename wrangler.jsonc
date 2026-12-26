@@ -1,7 +1,7 @@
 {
-  // Cloudflare Pages project behind https://kidplay.pages.dev (static files only).
+  // Cloudflare Pages project behind https://kids-playhouse.pages.dev (static files only).
   // Keep the name: the address is where children's progress and installed apps live.
-  "name": "kidplay",
+  "name": "kids-playhouse",
   "compatibility_date": "2026-12-01",
   "pages_build_output_dir": "./dist"
 }

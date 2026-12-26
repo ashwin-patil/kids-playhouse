@@ -1,7 +1,7 @@
-<p align="center"><a href="https://kidplay.pages.dev"><img src="docs/banner.png" alt="Kids PlayHouse: small learning games for curious kids" width="100%"></a></p>
+<p align="center"><a href="https://kids-playhouse.pages.dev"><img src="docs/banner.png" alt="Kids PlayHouse: small learning games for curious kids" width="100%"></a></p>
 
 <p align="center">
-<a href="https://kidplay.pages.dev"><img src="https://img.shields.io/badge/play-kidplay.pages.dev-EE5A3A?style=for-the-badge" alt="Play at kidplay.pages.dev"></a>
+<a href="https://kids-playhouse.pages.dev"><img src="https://img.shields.io/badge/play-kids--playhouse.pages.dev-EE5A3A?style=for-the-badge" alt="Play at kids-playhouse.pages.dev"></a>
 <img src="https://img.shields.io/badge/ages-4_to_8-FFC93C?style=for-the-badge" alt="Ages 4 to 8">
 <img src="https://img.shields.io/badge/works-offline-34B6C6?style=for-the-badge" alt="Works offline">
 <img src="https://img.shields.io/badge/ads_and_tracking-none-1F6B4A?style=for-the-badge" alt="No ads or tracking">
@@ -10,24 +10,24 @@
 
 Kids PlayHouse is a small house of learning games for young children, with a new room for every game. They teach chess, music and reading through stories, puzzles, stickers and a daily surprise. Each game is its own web app that installs on a tablet or phone and works offline, with no ads, accounts or tracking.
 
-**[Play now at kidplay.pages.dev](https://kidplay.pages.dev)**
+**[Play now at kids-playhouse.pages.dev](https://kids-playhouse.pages.dev)**
 
 ## The games
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://kidplay.pages.dev/chess-friends/"><img src="docs/chess-friends.png" alt="Chess Friends: a map of islands with smiling chess pieces"></a><h3><img src="games/chess-friends/icons/icon-192.png" width="32" alt=""> Chess Friends</h3>Ages 5-6. Meet the pieces, trace how they move and learn to capture, defend and attack, one island at a time.</td>
-<td width="50%" valign="top"><a href="https://kidplay.pages.dev/chess-quest/"><img src="docs/chess-quest.png" alt="Chess Friends Quest: a branching trail of puzzles to rescue a friend"></a><h3><img src="games/chess-quest/icons/icon-192.png" width="32" alt=""> Chess Friends Quest</h3>Ages 5-7. For children who know the moves: spot patterns, solve mazes and choose a path to rescue a friend.</td>
+<td width="50%" valign="top"><a href="https://kids-playhouse.pages.dev/chess-friends/"><img src="docs/chess-friends.png" alt="Chess Friends: a map of islands with smiling chess pieces"></a><h3><img src="games/chess-friends/icons/icon-192.png" width="32" alt=""> Chess Friends</h3>Ages 5-6. Meet the pieces, trace how they move and learn to capture, defend and attack, one island at a time.</td>
+<td width="50%" valign="top"><a href="https://kids-playhouse.pages.dev/chess-quest/"><img src="docs/chess-quest.png" alt="Chess Friends Quest: a branching trail of puzzles to rescue a friend"></a><h3><img src="games/chess-quest/icons/icon-192.png" width="32" alt=""> Chess Friends Quest</h3>Ages 5-7. For children who know the moves: spot patterns, solve mazes and choose a path to rescue a friend.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://kidplay.pages.dev/bamboo-beats/"><img src="docs/bamboo-beats.png" alt="Bamboo Beats: a round drum with eight numbered notes"></a><h3><img src="games/bamboo-beats/icons/icon-192.png" width="32" alt=""> Bamboo Beats</h3>Ages 4-8. Learn an 8-note tongue drum, from the first tap to rhymes and whole songs. Play on the screen or on a real drum.</td>
-<td width="50%" valign="top"><a href="https://kidplay.pages.dev/story-safari/"><img src="docs/story-safari.png" alt="Story Safari: ninja animals at a fork in the path, with two choices"></a><h3><img src="games/story-safari/icons/icon-192.png" width="32" alt=""> Story Safari</h3>Ages 5-8. For children who already read short paragraphs: ten original stories, written clue puzzles, new words and books of their own.</td>
+<td width="50%" valign="top"><a href="https://kids-playhouse.pages.dev/bamboo-beats/"><img src="docs/bamboo-beats.png" alt="Bamboo Beats: a round drum with eight numbered notes"></a><h3><img src="games/bamboo-beats/icons/icon-192.png" width="32" alt=""> Bamboo Beats</h3>Ages 4-8. Learn an 8-note tongue drum, from the first tap to rhymes and whole songs. Play on the screen or on a real drum.</td>
+<td width="50%" valign="top"><a href="https://kids-playhouse.pages.dev/story-safari/"><img src="docs/story-safari.png" alt="Story Safari: ninja animals at a fork in the path, with two choices"></a><h3><img src="games/story-safari/icons/icon-192.png" width="32" alt=""> Story Safari</h3>Ages 5-8. For children who already read short paragraphs: ten original stories, written clue puzzles, new words and books of their own.</td>
 </tr>
 </table>
 
 ## Put it on an iPad
 
-1. Open [kidplay.pages.dev](https://kidplay.pages.dev) in Safari and tap a game.
+1. Open [kids-playhouse.pages.dev](https://kids-playhouse.pages.dev) in Safari and tap a game.
 2. Tap **Share**, then **Add to Home Screen**.
 3. Open it once from the new icon while online. After that it works offline.
 
@@ -77,7 +77,7 @@ A page uses shared code with a path such as `shared/chess/engine.js`. The build 
 
 ## Deploy to Cloudflare
 
-Kids PlayHouse is live at **https://kidplay.pages.dev** (Cloudflare Pages, project `kidplay`).
+Kids PlayHouse is live at **https://kids-playhouse.pages.dev** (Cloudflare Pages, project `kids-playhouse`).
 
 ```powershell
 npx wrangler@4 login     # first time only

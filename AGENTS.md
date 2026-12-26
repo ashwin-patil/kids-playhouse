@@ -36,4 +36,4 @@ Plain HTML, CSS and JavaScript. No framework, bundler or runtime dependency. Kee
 
 - The collection is **Kids PlayHouse** (that spelling). Logo: `site/brand/logo.svg`; on yellow: `icon.svg`. The home page is a house and each game is a room.
 - After changing the logo, home page or a game's look, remake the pictures with `python scripts/pictures.py`. For a new game, also add it to `GAMES` there and to the README.
-- The live address is still kidplay.pages.dev. Moving it would erase everyone's progress.
+- The live address is kids-playhouse.pages.dev. Moving it would erase everyone's progress.
