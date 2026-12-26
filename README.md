@@ -1,4 +1,4 @@
-# Kids learning games
+# Kids PlayHouse
 
 Small educational games for young children. Each game is its own installable web app that works offline, with no ads, accounts or tracking.
 
