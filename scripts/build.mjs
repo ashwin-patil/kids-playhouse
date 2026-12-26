@@ -39,6 +39,9 @@ function buildGame(g, dist) {
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="${esc(g.shortName)}">
+<meta property="og:site_name" content="Kids PlayHouse">
+<meta property="og:title" content="${esc(g.name)}">
+<meta property="og:description" content="${esc(g.description)}">
 <script src="pwa.js" defer></script>` + html.slice(at + 8);
   fs.writeFileSync(path.join(out, 'index.html'), html);
 

@@ -1,13 +1,37 @@
-# Kids PlayHouse
+<p align="center"><a href="https://kidplay.pages.dev"><img src="docs/banner.png" alt="Kids PlayHouse: small learning games for curious kids" width="100%"></a></p>
 
-Small educational games for young children. Each game is its own installable web app that works offline, with no ads, accounts or tracking.
+<p align="center">
+<a href="https://kidplay.pages.dev"><img src="https://img.shields.io/badge/play-kidplay.pages.dev-EE5A3A?style=for-the-badge" alt="Play at kidplay.pages.dev"></a>
+<img src="https://img.shields.io/badge/ages-4_to_8-FFC93C?style=for-the-badge" alt="Ages 4 to 8">
+<img src="https://img.shields.io/badge/works-offline-34B6C6?style=for-the-badge" alt="Works offline">
+<img src="https://img.shields.io/badge/ads_and_tracking-none-1F6B4A?style=for-the-badge" alt="No ads or tracking">
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-5A1F55?style=for-the-badge" alt="MIT license"></a>
+</p>
 
-| Game | Ages | Folder |
-|---|---|---|
-| Chess Friends | 5-6 | `games/chess-friends` |
-| Chess Friends Quest | 5-7 | `games/chess-quest` |
-| Bamboo Beats (8-note tongue drum) | 4-8 | `games/bamboo-beats` |
-| Story Safari (reading for children who already read short paragraphs) | 5-8 | `games/story-safari` |
+Kids PlayHouse is a small house of learning games for young children, with a new room for every game. They teach chess, music and reading through stories, puzzles, stickers and a daily surprise. Each game is its own web app that installs on a tablet or phone and works offline, with no ads, accounts or tracking.
+
+**[Play now at kidplay.pages.dev](https://kidplay.pages.dev)**
+
+## The games
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://kidplay.pages.dev/chess-friends/"><img src="docs/chess-friends.png" alt="Chess Friends: a map of islands with smiling chess pieces"></a><h3><img src="games/chess-friends/icons/icon-192.png" width="32" alt=""> Chess Friends</h3>Ages 5-6. Meet the pieces, trace how they move and learn to capture, defend and attack, one island at a time.</td>
+<td width="50%" valign="top"><a href="https://kidplay.pages.dev/chess-quest/"><img src="docs/chess-quest.png" alt="Chess Friends Quest: a branching trail of puzzles to rescue a friend"></a><h3><img src="games/chess-quest/icons/icon-192.png" width="32" alt=""> Chess Friends Quest</h3>Ages 5-7. For children who know the moves: spot patterns, solve mazes and choose a path to rescue a friend.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://kidplay.pages.dev/bamboo-beats/"><img src="docs/bamboo-beats.png" alt="Bamboo Beats: a round drum with eight numbered notes"></a><h3><img src="games/bamboo-beats/icons/icon-192.png" width="32" alt=""> Bamboo Beats</h3>Ages 4-8. Learn an 8-note tongue drum, from the first tap to rhymes and whole songs. Play on the screen or on a real drum.</td>
+<td width="50%" valign="top"><a href="https://kidplay.pages.dev/story-safari/"><img src="docs/story-safari.png" alt="Story Safari: ninja animals at a fork in the path, with two choices"></a><h3><img src="games/story-safari/icons/icon-192.png" width="32" alt=""> Story Safari</h3>Ages 5-8. For children who already read short paragraphs: ten original stories, written clue puzzles, new words and books of their own.</td>
+</tr>
+</table>
+
+## Put it on an iPad
+
+1. Open [kidplay.pages.dev](https://kidplay.pages.dev) in Safari and tap a game.
+2. Tap **Share**, then **Add to Home Screen**.
+3. Open it once from the new icon while online. After that it works offline.
+
+Each game gets its own icon. Progress stays on that device.
 
 ## Run it
 
@@ -27,7 +51,7 @@ npm run new -- word-garden "Word Garden"
 
 This makes a small working game in `games/word-garden`. Then:
 
-1. Edit `game.json` (name, description, ages, colours).
+1. Edit `game.json` (name, description, ages, colors).
 2. Draw `icon.svg`, keeping the art inside the middle 80%, and make the PNGs:
    `npm install --no-save sharp`, then `npm run icons -- word-garden`.
 3. Build the game in `index.html` and `app.js`.
@@ -39,10 +63,11 @@ The build adds the manifest, icons, offline cache and home page card for you.
 ```
 games/<id>/        one game: index.html, its scripts, game.json, icon.svg, icons/
 shared/chess/      chess rules, board and characters used by both chess games
-shared/fonts/      Fredoka and Andika (open licences included)
+shared/fonts/      Fredoka and Andika (open licenses included)
 shared/pwa/        the offline cache and its loader
-site/              home page, 404 page and security headers
-scripts/           build, dev server, new game, icons
+site/              home page, 404 page, logo (site/brand/) and security headers
+scripts/           build, dev server, new game, icons, README pictures
+docs/              pictures for this page
 templates/game/    what "npm run new" copies
 tests/             run by npm test
 tools/             browser playthroughs, and the maker of the Chess Quest puzzle bank
@@ -52,7 +77,7 @@ A page uses shared code with a path such as `shared/chess/engine.js`. The build 
 
 ## Deploy to Cloudflare
 
-The games are live at **https://kidplay.pages.dev** (Cloudflare Pages, project `kidplay`).
+Kids PlayHouse is live at **https://kidplay.pages.dev** (Cloudflare Pages, project `kidplay`).
 
 ```powershell
 npx wrangler@4 login     # first time only
@@ -68,5 +93,9 @@ Games then live at addresses such as `/chess-friends/` and `/bamboo-beats/`, and
 - **Progress is saved on each device**, in the browser. It does not sync between devices, and clearing site data erases it.
 - **Changing the domain starts everyone from zero**, so pick the final domain before sharing links.
 - **Updates**: a changed game downloads in the background and shows the next time it is opened.
-- **Microphone**: only Bamboo Beats uses it, to hear a real drum, and only after a grown-up allows it. Sound is analysed on the device and never recorded or sent. It needs https (or localhost).
+- **Microphone**: only Bamboo Beats uses it, to hear a real drum, and only after a grown-up allows it. Sound is analyzed on the device and never recorded or sent. It needs https (or localhost).
 - **Read-aloud** uses the voices built into the device, so it sounds different on each one.
+
+## License
+
+The code, stories and artwork are under the [MIT License](LICENSE). The Fredoka and Andika fonts have their own open licenses, kept beside them in `shared/fonts/`. The drum songs are traditional tunes.

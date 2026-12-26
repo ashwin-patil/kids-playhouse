@@ -1,4 +1,4 @@
-# Notes for coding agents
+# Kids PlayHouse: notes for coding agents
 
 Plain HTML, CSS and JavaScript. No framework, bundler or runtime dependency. Keep it that way unless asked.
 
@@ -31,3 +31,9 @@ Plain HTML, CSS and JavaScript. No framework, bundler or runtime dependency. Kee
 - Stories live in `stories.js`; pictures are drawn from sprite text by `art.js` (`name:outfit:mood@x,size`). `npm test` checks that every page can be reached, treasure words are in the text and each question has one right answer.
 - Stories and characters are original. Do not add characters from shows, toys or books.
 - Keep story ids: finished stories and stickers are saved under them in `games.story-safari`.
+
+## Brand
+
+- The collection is **Kids PlayHouse** (that spelling). Logo: `site/brand/logo.svg`; on yellow: `icon.svg`. The home page is a house and each game is a room.
+- After changing the logo, home page or a game's look, remake the pictures with `python scripts/pictures.py`. For a new game, also add it to `GAMES` there and to the README.
+- The live address is still kidplay.pages.dev. Moving it would erase everyone's progress.

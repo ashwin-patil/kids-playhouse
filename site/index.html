@@ -1,12 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Kids PlayHouse</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Small learning games for young children. They work offline and have no ads.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Small learning games for young children: chess, music and reading. They work offline and have no ads.">
+<meta name="theme-color" content="#A9E1F2"><link rel="icon" type="image/svg+xml" href="/brand/icon.svg"><link rel="apple-touch-icon" href="/brand/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="PlayHouse">
+<meta property="og:site_name" content="Kids PlayHouse"><meta property="og:title" content="Kids PlayHouse"><meta property="og:description" content="Small learning games for young children: chess, music and reading. No ads, and they work offline."><meta property="og:image" content="https://kidplay.pages.dev/brand/social.png"><meta property="og:url" content="https://kidplay.pages.dev/"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#FFC93C;color:#3A2400;font:18px/1.4 Andika,"Trebuchet MS",sans-serif;padding:clamp(24px,5vw,56px) max(16px,calc((100% - 1000px)/2))}
-h1{font:700 clamp(36px,7vw,56px)/1.05 Fredoka,"Trebuchet MS",sans-serif;margin:0 0 6px}p{margin:0 0 28px}main{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.game{background:var(--c);border-radius:32px;overflow:hidden;color:inherit;text-decoration:none;box-shadow:0 7px 0 #0003;display:grid;grid-template-rows:1fr auto;max-width:480px}.game:active{transform:translateY(5px);box-shadow:0 2px 0 #0003}.game:focus-visible{outline:6px solid #3A2400;outline-offset:4px}
-.game img{width:72%;height:auto;margin:16px auto;display:block}.game span{background:#FFF9F1;padding:16px 20px;display:grid;gap:4px}b{font:600 26px/1.1 Fredoka,"Trebuchet MS",sans-serif}i{font-style:normal}small{font-size:15px;color:#7A5272}
-</style></head><body><h1>Kids PlayHouse</h1><p>Pick a game! Every game works offline once it has been opened.</p><main>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(#A9E1F2 0 62%,#8CCB5E 62%);background-attachment:fixed;color:#33201A;font:18px/1.4 Andika,"Trebuchet MS",sans-serif;padding:max(18px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.house{max-width:980px;margin:auto}.roof{position:relative;display:grid;justify-items:center;align-content:end;aspect-ratio:980/300;min-height:190px;width:100%;color:#fff;text-align:center;padding-bottom:clamp(16px,3vw,30px)}.roof>svg{position:absolute;inset:0;width:100%;height:100%}
+.roof h1{position:relative;font:700 clamp(34px,7vw,66px)/1 Fredoka,"Trebuchet MS",sans-serif;margin:0;text-shadow:0 3px 0 #8F2C18}.roof img{position:relative;width:clamp(58px,10vw,104px);height:auto;margin-bottom:4px}
+.walls{background:#FFF1D6;margin:0 4.500%;border:5px solid #33201A;border-top:0;border-radius:0 0 26px 26px;padding:clamp(14px,3vw,30px)}.walls>p{margin:0 0 18px;text-align:center;font-size:20px}main{display:grid;gap:clamp(14px,2.500vw,26px);grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.game{background:var(--c);border:5px solid #33201A;border-radius:24px;overflow:hidden;color:inherit;text-decoration:none;display:grid;grid-template-rows:1fr auto;transition:transform .15s}.game:active{transform:scale(.97)}.game:focus-visible{outline:6px solid #FFC93C;outline-offset:3px}@media(hover:hover){.game:hover{transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){.game{transition:none}}
+.game img{width:62%;max-width:230px;height:auto;margin:10px auto;display:block}.game span{background:#FFFDF8;border-top:5px solid #33201A;padding:14px 18px 16px;display:grid;gap:4px;align-content:start}b{font:600 25px/1.1 Fredoka,"Trebuchet MS",sans-serif}i{font-style:normal}small{font-size:15px;color:#73564B}
+footer{text-align:center;margin:20px auto 0;max-width:60ch;font-size:16px}
+</style></head><body><div class="house"><header class="roof"><svg viewBox="0 0 980 300" preserveAspectRatio="none" aria-hidden="true"><path d="M760 40h92v180h-92z" fill="#C2432A" stroke="#33201A" stroke-width="5" vector-effect="non-scaling-stroke"/><path d="M490 6L972 278q10 18-12 18H20q-22 0-12-18z" fill="#EE5A3A" stroke="#33201A" stroke-width="5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><img src="/brand/logo.svg" width="104" height="104" alt=""><h1>Kids PlayHouse</h1></header>
+<div class="walls"><p>Pick a room to play in!</p><main>
 <!-- GAMES -->
-</main></body></html>
+</main></div><footer>No ads and no accounts. Every game works offline once it has been opened.</footer></div></body></html>

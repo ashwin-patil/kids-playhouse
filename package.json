@@ -2,6 +2,7 @@
   "name": "kids-playhouse",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Small educational games for young children, each one an installable web app.",
   "engines": { "node": ">=20" },
