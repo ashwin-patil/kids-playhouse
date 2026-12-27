@@ -12,6 +12,12 @@ Kids PlayHouse is a small house of learning games for young children, with a new
 
 **[Play now at kids-playhouse.pages.dev](https://kids-playhouse.pages.dev)**
 
+## Watch the film
+
+Why a dad builds these games, and what is in every room (2 minutes, with sound).
+
+https://github.com/user-attachments/assets/125e709d-8d7e-43f2-8dbd-aecc72b849c7
+
 ## The games
 
 <table>
