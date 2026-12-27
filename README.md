@@ -21,7 +21,7 @@ Kids PlayHouse is a small house of learning games for young children, with a new
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://kids-playhouse.pages.dev/bamboo-beats/"><img src="docs/bamboo-beats.png" alt="Bamboo Beats: a round drum with eight numbered notes"></a><h3><img src="games/bamboo-beats/icons/icon-192.png" width="32" alt=""> Bamboo Beats</h3>Ages 4-8. Learn an 8-note tongue drum, from the first tap to rhymes and whole songs. Play on the screen or on a real drum.</td>
-<td width="50%" valign="top"><a href="https://kids-playhouse.pages.dev/story-safari/"><img src="docs/story-safari.png" alt="Story Safari: ninja animals at a fork in the path, with two choices"></a><h3><img src="games/story-safari/icons/icon-192.png" width="32" alt=""> Story Safari</h3>Ages 5-8. For children who already read short paragraphs: ten original stories, written clue puzzles, new words and books of their own.</td>
+<td width="50%" valign="top"><a href="https://kids-playhouse.pages.dev/story-safari/"><img src="docs/story-safari.png" alt="Story Safari: ninja animals at a fork in the path, with two choices"></a><h3><img src="games/story-safari/icons/icon-192.png" width="32" alt=""> Story Safari</h3>Ages 5-8. For children who already read short paragraphs: ten original stories, written clue puzzles, trivia with true facts, new words and books of their own.</td>
 </tr>
 </table>
 
@@ -65,12 +65,13 @@ games/<id>/        one game: index.html, its scripts, game.json, icon.svg, icons
 shared/chess/      chess rules, board and characters used by both chess games
 shared/fonts/      Fredoka and Andika (open licenses included)
 shared/pwa/        the offline cache and its loader
+shared/voice/      plays the recordings in games/<id>/voice/
 site/              home page, 404 page, logo (site/brand/) and security headers
 scripts/           build, dev server, new game, icons, README pictures
 docs/              pictures for this page
 templates/game/    what "npm run new" copies
 tests/             run by npm test
-tools/             browser playthroughs, and the maker of the Chess Quest puzzle bank
+tools/             browser playthroughs, the voice recorder, and the maker of the Chess Quest puzzle bank
 ```
 
 A page uses shared code with a path such as `shared/chess/engine.js`. The build copies that shared folder into the game, so every folder in `dist/` stands alone.
@@ -94,8 +95,10 @@ Games then live at addresses such as `/chess-friends/` and `/bamboo-beats/`, and
 - **Changing the domain starts everyone from zero**, so pick the final domain before sharing links.
 - **Updates**: a changed game downloads in the background and shows the next time it is opened.
 - **Microphone**: only Bamboo Beats uses it, to hear a real drum, and only after a grown-up allows it. Sound is analyzed on the device and never recorded or sent. It needs https (or localhost).
-- **Read-aloud** uses the voices built into the device, so it sounds different on each one.
+- **Read-aloud** is recorded speech that ships with each game, so it sounds the same everywhere. The first time a game is opened, it downloads its recordings in the background (a few MB; about 10 MB for Story Safari). Text that is made up on the spot, such as a child's own book, uses the device's voice.
 
 ## License
 
-The code, stories and artwork are under the [MIT License](LICENSE). The Fredoka and Andika fonts have their own open licenses, kept beside them in `shared/fonts/`. The drum songs are traditional tunes.
+The code, stories and artwork are under the [MIT License](LICENSE). The Fredoka and Andika fonts have their own open licenses, kept beside them in `shared/fonts/`. The drum songs are traditional tunes. The recorded voices (Nicole and Bella) were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open model under the Apache 2.0 license.
+
+Story Safari's trivia mentions Ninjago, LEGO, Marvel, DC, Disney and Pixar names only to ask about them. Those names belong to their owners, who have not made or approved this project. None of their artwork is used.

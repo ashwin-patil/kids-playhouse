@@ -23,11 +23,11 @@
   // ---------- voice ----------
   let tts = null, touched = false, sid = 0; const synth = window.speechSynthesis;
   addEventListener('pointerdown', () => touched = true, true); addEventListener('keydown', () => touched = true, true);
-  const hush = () => { sid++; try { tts && tts.stop(); } catch (e) { } try { synth && synth.cancel(); } catch (e) { } M.ear.open(); };
+  const hush = () => { sid++; window.Voice && Voice.stop(); try { tts && tts.stop(); } catch (e) { } try { synth && synth.cancel(); } catch (e) { } M.ear.open(); };
   function speak(t, force) {                                      // resolves when the words are finished (or straight away if silent)
     if ((!S.set.voice && !force) || !touched || !t) return Promise.resolve(); hush(); const id = sid; M.ear.hush(20000);
     const local = () => new Promise(done => { if (!synth) return done(); try { const u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = .92; u.pitch = 1.1; u.onend = u.onerror = () => done(); synth.speak(u); setTimeout(done, 900 + t.length * 95); setTimeout(() => { if (!synth.speaking && !synth.pending) done(); }, 700); } catch (e) { done(); } });
-    return (tts ? Promise.resolve(tts.speak(t, { voice: 'airy', rate: .92, language: 'en' })).catch(e => id === sid && !/stop|replac|abort|interrupt/i.test(String(e && e.code)) ? local() : 0) : local()).then(() => { if (id === sid) M.ear.open(); });
+    if (window.__said) __said.add(t); const old = () => id !== sid ? undefined : (tts ? Promise.resolve(tts.speak(t, { voice: 'airy', rate: .92, language: 'en' })).catch(e => id === sid && !/stop|replac|abort|interrupt/i.test(String(e && e.code)) ? local() : 0) : local()); return (window.Voice && Voice.can(t) ? Voice.say(t).then(ok => ok || old()) : Promise.resolve(old())).then(() => { if (id === sid) M.ear.open(); });
   }
   const pitch = () => S.tune && S.tune['1'] || M.C5, hit = (n, at, v) => { if (at === undefined || at < .05) M.ear.hush(500); M.strike(n, at || 0, v || .5, null, pitch()); };
   const jingle = big => (big ? ['1', '2', '3', '5', '8'] : ['3', '5', '8']).forEach((n, i) => M.strike(n, .05 + i * .11, .25, null, pitch()));

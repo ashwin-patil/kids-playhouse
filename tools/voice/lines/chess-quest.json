@@ -1,0 +1,3745 @@
+[
+{
+"t": "Hello!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A card is dusty!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "cards are dusty!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Great job!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You did it!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Super!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Well done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Fantastic!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Hooray!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Try again!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Great first step!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now where does the King go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now finish it.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Checkmate!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Good check, but the King can run here.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Close every door!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Good check, but a friend can help the King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A good try, but there is a bigger trick!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Think back and try again!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You put everyone back!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Too risky!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A guard can see that square.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Wow!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The shortest path!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "5 extra points.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You got the key!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now find the door.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Shiny!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "3 extra points.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No way out from here.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Let's start this maze again!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Shiny again!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Good looking!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Try this level once more.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You finished the whole trail!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Puzzle solved!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Out of the maze!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Solved it!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You sit down for a tiny rest.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "All your sparkles come back!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A cosy campfire.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rest here, or look around?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You feel great!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "All your sparkles are back.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You found 20 points under a rock!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Ouch!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Lucky move!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Hey!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That tickles!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Oh no, my hat is wobbling!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You are too clever!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Erase all points and stickers?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This card is locked.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Learn the one before it first!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Surprise!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I will read to you.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I go straight.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I go on the slant.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I go straight and on the slant.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I take one step, any way.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I jump in an L.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I walk forward and capture on the slant.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A lonely snack is a piece that nobody guards.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You can take it, and nobody takes you back!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "One dark piece has no helper.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Take the lonely snack!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for a dark piece with no friends guarding it.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A knight fork pokes two big pieces in one jump.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "They can't both run away!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Jump the Knight so it attacks two big pieces!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Find an L jump that touches two big pieces.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A tiny pawn can poke two big pieces, one with each hand!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Push a pawn so it attacks two big pieces!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A pawn attacks on the slant, one on each side.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The Queen sees so many ways.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "She can poke two pieces from far away!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Move the Queen so she attacks two pieces at once!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Find a safe square where the Queen sees two pieces.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A pin makes a piece freeze.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Its King is hiding right behind it, so it can't move away!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Freeze a dark piece!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Line up with it and the King behind.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Make a line: you, a dark piece, then the King.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A skewer pokes right through.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The King runs away, and you take the piece behind!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Poke the big piece in front, and win the one behind!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Make a line: you, the big one, then another piece behind.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "One piece steps away like a door opening, and a friend behind it attacks!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Open the surprise door!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Move one piece so the friend behind it attacks.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which piece is standing in its friend's way?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Move that one.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A dark piece is guarding a friend.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Take the guard first, and then the friend is all alone!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Take the guard, so its friend has no helper!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Who is doing the guarding?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Take that one.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The King is stuck behind his own pawns.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A Rook or Queen slides to the last row.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The King is stuck behind his pawns.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Checkmate him on the last row!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Slide to the very last row, where the King can't climb out.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Two strong pieces climb together, like feet on a ladder.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "One guards a row, the other gives check.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "One piece guards the row.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Use the other for checkmate!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Keep one piece as a wall, and check with the other.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The Queen steps right next to the dark King, and her own King keeps her safe.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Mwah!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Give the King a kiss!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Put the Queen right next to him, with your King helping.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The Queen must stand next to the dark King, and next to your King.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The Queen steps right next to the King, and a friend far away keeps her safe.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Put the Queen next to the King, where a friend guards her.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Find a square next to the King that one of your pieces is guarding.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The King is squeezed in by all his own friends.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The Knight hops over.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The King is all squeezed in!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Hop the Knight for checkmate!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which Knight jump touches the King?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The King is in the corner.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The Rook stands next to him, and the Knight guards the Rook.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Trap the King in the corner.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The Knight will guard your Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Put the Rook next to the King, on a square the Knight guards.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "When you are in check there are three ways to be safe.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Run away, block with a friend, or take the bully!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You are in check!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Run, block or take.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Your King is still in check.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Run, block, or take the bully!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Sometimes checkmate takes two steps.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "First chase the King with a check, then finish him off!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Checkmate in two moves!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Start with a check that leaves the King only bad squares.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Try a different check.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where will the King have to go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Sharp eyes!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That is the one.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap the dark piece that nobody guards!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That one has a helper, or you can't reach it.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which dark piece is the guard?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap it!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which light piece is the door?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap the one that should step away!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Who is giving check to your King?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap the bully!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Who can reach your King?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap the dark King that is trapped!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for the dark crown with a cross.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Can you see it?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The dark King is in trouble.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Find checkmate!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is a trick hiding here.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Can you spot it?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Nearly!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "One piece is different.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look again.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which small board is the twin of the top board?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Exactly the same!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "What comes next?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Who comes next in the parade?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Say the pattern out loud from the start.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Then try again!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You cracked the pattern!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board has the pattern?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Check or checkmate?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Can the King get away?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Is it just check, or is it checkmate?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is no way out.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Only check.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is a way out!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Try every square around the King.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Is any of them safe?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look closely.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look carefully!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You will put them all back.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Get the key, then the door!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Step on a friend to change into them.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Get the key, then go to the door!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The tide is going out.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Hop across the rocks!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A parrot squawks.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pattern!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The bridge is made of old oars.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A crab waves you through the gate.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Something is humming under the sand.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The lighthouse blinks two times.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Your boots float off the ground.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A robot door says, solve me please.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Moon mice are asleep in the crater.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A comet left a trail of glitter.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The stars are lined up in a row.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The rocket needs a clever pilot.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The road is sticky with caramel.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A gumdrop gate is stuck shut.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The lollipops point in funny ways.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Marshmallow clouds roll past.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A biscuit bridge goes crunch.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The chocolate river bubbles.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The wind blows.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Whoosh!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "An icy door has a puzzle on it.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Penguins stand in a pattern.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Your lantern glows on the snow.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The cave sparkles like stars.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A snow owl watches you.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The vines make a maze.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A monkey guards the stone door.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Butterflies fly in pairs.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Drums go boom, boom, tap.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The old temple wakes up.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A frog knows the way.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The hallway turns and turns.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A shield on the wall has a riddle.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The candles light up one by one.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A painting winks at you.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The stairs move by themselves!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A tiny ghost giggles.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The trees moved.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which way now?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A magic door asks a question.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Fireflies blink a pattern.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A mushroom ring starts to glow.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The wizard left his notebook.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "An owl nods slowly.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The pyramid is full of corners.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A stone cat blocks the door.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Footprints go left, right, left.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The wind hums a tune.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A secret stair goes down.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The lamp is getting warm.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A sleepy tortoise is on the path.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "It laughs and gives you a present!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "It wakes up happy.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You feel brave!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You find two bottles.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Fizzy!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You feel full of sparkle.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Hiccup!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A star pops out.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A bird has lost its nest.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You found it!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The bird gives you shiny things.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Yum!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are both full of sparkle.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is a tiny door in a tree.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A mouse says hello and gives you a star.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "So many fireflies!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "They fly along with you.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A wishing well!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Plink, plonk.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Your wish came true!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The well sends up a warm glow.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A cloud wants to play.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bouncy, bouncy!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Stars fall out.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "So soft.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You feel rested.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a pawn fork?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No pawn fork there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look at another board.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a knight fork?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No knight fork there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows the skewer?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No the skewer there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a corner trap?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No corner trap there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap every dark piece my Rook eyes can see.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There are 2!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Something is in the way, or I don't move like that.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap every dark piece my Bishop eyes can see.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap every dark piece my Queen eyes can see.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There are 5!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a queen fork?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No queen fork there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap every dark piece my Knight eyes can see.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows the pin?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No the pin there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There are 3!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There are 4!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows the ladder?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No the ladder there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a trapped at home?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No trapped at home there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows queen's kiss?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No queen's kiss there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a helper far away?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No helper far away there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows the big squeeze?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No the big squeeze there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a lonely snack!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Lonely snack!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No lonely snack there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Lonely snack: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a lonely snack?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a knight fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Knight fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Knight fork: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a pawn fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Pawn fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pawn fork: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a queen fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Queen fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Queen fork: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was the pin!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: The pin!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The pin: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was the skewer!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: The skewer!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The skewer: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a surprise door!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Surprise door!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No surprise door there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Surprise door: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a surprise door?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a tickle the guard!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Tickle the guard!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No tickle the guard there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tickle the guard: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a tickle the guard?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was Trapped at home!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Trapped at home!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Trapped at home: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was the ladder!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: The ladder!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The ladder: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was Queen's kiss!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Queen's kiss!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Queen's kiss: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a helper far away!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Helper far away!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Helper far away: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was the big squeeze!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: The big squeeze!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The big squeeze: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was a corner trap!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Corner trap!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Corner trap: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was Run, block, take!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Run, block, take!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No run, block, take there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Run, block, take: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a run, block, take?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was Two-step mate!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this: Two-step mate!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No two-step mate there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Two-step mate: still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows a two-step mate?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the light Pawn go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the dark Pawn go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are a Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Careful, your Pawn would be taken there!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This Pawn is making a fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap every dark piece my Pawn eyes can see.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I am the Pawn.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where was the Pawn?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the light Rook go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the dark Rook go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are a Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Careful, your Rook would be taken there!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This Rook is making a fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I am the Rook.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where was the Rook?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the light Knight go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the dark Knight go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are a Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Careful, your Knight would be taken there!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This Knight is making a fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I am the Knight.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where was the Knight?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the light Bishop go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the dark Bishop go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are a Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Careful, your Bishop would be taken there!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This Bishop is making a fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I am the Bishop.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where was the Bishop?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the light Queen go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the dark Queen go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are a Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Careful, your Queen would be taken there!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This Queen is making a fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I am the Queen.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where was the Queen?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the light King go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the dark King go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are a King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Careful, your King would be taken there!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This King is making a fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap every dark piece my King eyes can see.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I am the King.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where was the King?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap both the pieces it is poking.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap all the pieces it is poking.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is 1!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There are 6!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There are 7!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There are 8!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Choo choo!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Twin boards: level 1 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Twin boards: level 2 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Twin boards: level 3 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Twin boards: level 4 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Twin boards: level 5 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Twin boards: level 6 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": level 1 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": level 2 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": level 3 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": level 4 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": level 5 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": level 6 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Spot the trick: level 1 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Spot the trick: level 2 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Spot the trick: level 3 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Spot the trick: level 4 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Spot the trick: level 5 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Spot the trick: level 6 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Remember the board: level 1 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Remember the board: level 2 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Remember the board: level 3 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Remember the board: level 4 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Remember the board: level 5 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Remember the board: level 6 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "X-ray eyes: level 1 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "X-ray eyes: level 2 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "X-ray eyes: level 3 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "X-ray eyes: level 4 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "X-ray eyes: level 5 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "X-ray eyes: level 6 done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That is",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is Captain Grumble!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is Doctor Beep!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is Shadow Pony!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is Queen Loud!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is King Buzz!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is Mister Sneaky!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is Madam Smoke!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is King Clank!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "A 1.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 1."
+},
+{
+"t": "A 2.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 2."
+},
+{
+"t": "A 3.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 3."
+},
+{
+"t": "A 4.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 4."
+},
+{
+"t": "A 5.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 5."
+},
+{
+"t": "A 6.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 6."
+},
+{
+"t": "A 7.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 7."
+},
+{
+"t": "A 8.",
+"v": "af_bella",
+"s": 0.92,
+"say": "eh 8."
+},
+{
+"t": "B 1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "B 2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "B 3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "B 4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "B 5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "B 6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "B 7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "B 8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "C 8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "D 8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "E 8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "F 8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "G 8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "H 8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pawn.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pawn to",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pawn captures on",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rook.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rook to",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rook captures on",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Knight.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Knight to",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Knight captures on",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bishop.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bishop to",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bishop captures on",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Queen.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Queen to",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Queen captures on",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "King.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "King to",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "King captures on",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Armour Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Armour King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Armour Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Armour Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Armour Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Armour Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Builder Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Builder King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Builder Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Builder Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Builder Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Builder Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bumblebee Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bumblebee King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bumblebee Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bumblebee Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bumblebee Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bumblebee Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Chef Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Chef King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Chef Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Chef Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Chef Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Chef Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Cowboy Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Cowboy King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Cowboy Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Cowboy Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Cowboy Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Cowboy Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Detective Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Detective King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Detective Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Detective Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Detective Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Detective Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Dragon Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Dragon King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Dragon Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Dragon Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Dragon Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Dragon Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Garden Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Garden King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Garden Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Garden Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Garden Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Garden Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Ninja Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Ninja King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Ninja Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Ninja Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Ninja Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Ninja Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Owl Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Owl King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Owl Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Owl Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Owl Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Owl Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Party Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Party King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Party Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Party Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Party Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Party Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pirate Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pirate King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pirate Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pirate Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pirate Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pirate Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Robot Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Robot King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Robot Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Robot Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Robot Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Robot Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rock star Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rock star King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rock star Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rock star Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rock star Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Rock star Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Snowy Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Snowy King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Snowy Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Snowy Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Snowy Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Snowy Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Space Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Space King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Space Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Space Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Space Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Space Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Super Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Super King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Super Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Super Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Super Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Super Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Wizard Bishop!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Wizard King!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Wizard Knight!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Wizard Pawn!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Wizard Queen!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Wizard Rook!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You rescued",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Beat the puzzles to rescue",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Find",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Yes",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Is",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "light or dark?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The treasure is under",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Then find",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Play this move",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "check",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You made it out in",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "moves!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "carriage!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "carriages!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "1.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "2.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "3.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "4.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "5.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "6.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "7.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "8.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "9.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "10.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "11.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "12.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "13.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "14.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "15.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "16.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "17.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "18.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "19.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "20.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "21.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "22.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "23.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "24.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "25.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "26.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "27.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "28.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "29.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "30.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "31.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "32.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "33.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "34.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "35.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "36.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "37.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "38.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "39.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "40.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Yes, that's",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That was",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Careful, your",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "would be taken there!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "That is not check yet.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Look for this:",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Where does the",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "go?",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Best:",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "I am a",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Now you are a",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "star!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": still golden!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": level",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ": amazing!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "New record!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": ", or",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "There is",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pick your path to start the quest.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "to win this one!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "No",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "there.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Which board shows",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "This",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "is making a fork!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "the pieces it is poking.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tap every dark piece my",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "eyes can see.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Lonely snack.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Knight fork.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Pawn fork.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Queen fork.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The pin.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The skewer.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Surprise door.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Tickle the guard.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Trapped at home.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The ladder.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Queen's kiss.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Helper far away.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "The big squeeze.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Corner trap.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Run, block, take.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Two-step mate.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Twin boards.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Spot the trick.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Remember the board.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "X-ray eyes.",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "finished!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Bronze star!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Silver star!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "Gold star!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 1",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 2",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 3",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 4",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 5",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 6",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 7",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "level 8",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "done!",
+"v": "af_bella",
+"s": 0.92
+},
+{
+"t": "You got a new sticker.",
+"v": "af_bella",
+"s": 0.92
+}
+]

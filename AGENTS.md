@@ -37,3 +37,14 @@ Plain HTML, CSS and JavaScript. No framework, bundler or runtime dependency. Kee
 - The collection is **Kids PlayHouse** (that spelling). Logo: `site/brand/logo.svg`; on yellow: `icon.svg`. The home page is a house and each game is a room.
 - After changing the logo, home page or a game's look, remake the pictures with `python scripts/pictures.py`. For a new game, also add it to `GAMES` there and to the README.
 - The live address is kids-playhouse.pages.dev. Moving it would erase everyone's progress.
+
+## Voice
+
+- Story Safari's stories, words and meanings are read by Nicole (`af_nicole`, speed 0.9; single words 0.82). Everything else, including trivia, is Bella (`af_bella`, 0.92).
+- `Voice.can(text)` looks for the whole text, then each sentence, then recorded pieces. If anything is missing, the game falls back to the device's voice, so **new or changed text needs a new recording**. `npm test` fails if a story page, story word or trivia line has none.
+- To record: the lines are in `tools/voice/lines/*.json`. Run `tools/voice/record.py`, then `tools/voice/pack.py` (usage at the top of each).
+- Recordings are not in the offline cache list. `shared/voice/voice.js` downloads them once and keeps them until their file name (a hash) changes.
+
+## Trivia
+
+- Facts about real shows and films, in words only. No pictures, logos, songs or quoted lines from them. Every question ends with a true fact about the real world: check it before adding.

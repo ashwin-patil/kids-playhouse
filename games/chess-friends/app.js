@@ -28,9 +28,9 @@
   const sfx = k => { if (!S.set.sfx) return; ({ tap: () => tone(520, 0, .09, .06), move: () => { tone(300, 0, .1, .1); tone(420, .05, .1, .08); }, star: () => { tone(880, 0, .16); tone(1320, .08, .2); }, cap: () => { tone(260, 0, .1, .14); tone(620, .07, .16); }, no: () => { tone(260, 0, .16, .07, 'sine'); tone(220, .1, .2, .07, 'sine'); }, win: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .1, .28)), big: () => [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => tone(f, i * .12, .35)) })[k](); };
   let tts = null, touched = false; const synth = window.speechSynthesis; let sid = 0;
   addEventListener('pointerdown', () => touched = true, true); addEventListener('keydown', () => touched = true, true);
-  const hush = () => { sid++; try { tts && tts.stop(); } catch (e) { } try { synth && synth.cancel(); } catch (e) { } };
+  const hush = () => { sid++; window.Voice && Voice.stop(); try { tts && tts.stop(); } catch (e) { } try { synth && synth.cancel(); } catch (e) { } };
   const local = t => { try { if (!synth) return; const u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = .92; u.pitch = 1.1; synth.speak(u); } catch (e) { } };
-  function speak(t, force) { if ((!S.set.voice && !force) || !touched || !t) return; hush(); const id = sid; t = t.replace(/\b([a-h])([1-8])\b/g, (_, a, b) => `${a.toUpperCase()} ${b}`); if (tts) Promise.resolve(tts.speak(t, { voice: 'airy', rate: .92, language: 'en' })).catch(e => { if (id === sid && !/stop|replac|abort|interrupt/i.test(String(e && e.code))) local(t); }); else local(t); }
+  function speak(t, force) { if ((!S.set.voice && !force) || !touched || !t) return; hush(); const id = sid; t = t.replace(/\b([a-h])([1-8])\b/g, (_, a, b) => `${a.toUpperCase()} ${b}`); if (window.__said) __said.add(t); const old = () => { if (id !== sid) return; if (tts) Promise.resolve(tts.speak(t, { voice: 'airy', rate: .92, language: 'en' })).catch(e => { if (id === sid && !/stop|replac|abort|interrupt/i.test(String(e && e.code))) local(t); }); else local(t); }; if (window.Voice && Voice.can(t)) Voice.say(t).then(ok => ok || old()); else old(); }
 
   // ---------- rewards ----------
   const RANKS = [[0, 'p', 'Pawn'], [150, 'n', 'Knight'], [400, 'b', 'Bishop'], [800, 'r', 'Rook'], [1400, 'q', 'Queen'], [2400, 'k', 'King']];

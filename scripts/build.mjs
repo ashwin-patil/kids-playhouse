@@ -51,8 +51,9 @@ function buildGame(g, dist) {
     icons: [{ src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }]
   }, null, 2));
 
-  // every file goes in the offline cache; the version changes whenever any byte does
-  const files = walk(out).filter(f => f !== 'sw.js' && !/LICENSE/.test(f)), sw = fs.readFileSync(p('shared/pwa/sw.js'), 'utf8'), h = createHash('sha256').update(sw);
+  // recordings (voice/*.mp3) are left out: shared/voice/voice.js fetches and keeps them itself, so a code change never downloads them again
+  // every other file goes in the offline cache; the version changes whenever any byte does
+  const files = walk(out).filter(f => f !== 'sw.js' && !/LICENSE/.test(f) && !/^voice\/.*\.mp3$/.test(f)), sw = fs.readFileSync(p('shared/pwa/sw.js'), 'utf8'), h = createHash('sha256').update(sw);
   for (const f of files) h.update(f).update(fs.readFileSync(path.join(out, f)));
   const version = h.digest('hex').slice(0, 12), list = files.map(f => f === 'index.html' ? './' : f);   // hosts redirect index.html to ./
   fs.writeFileSync(path.join(out, 'sw.js'), sw.replace('__GAME__', g.id).replace('__VERSION__', version).replace('/*__FILES__*/[]', JSON.stringify(list)));

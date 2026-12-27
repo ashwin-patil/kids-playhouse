@@ -24,3 +24,8 @@ test('clues: exactly one friend fits, and every clue is needed', () => {
     assert.equal(fit(-1), 1); assert.ok(c.clues.every(q => q.ok[c.i])); c.clues.forEach((_, j) => assert.ok(fit(j) > 1));
   }
 });
+test('trivia: one right answer, two different wrong ones and a fact', () => {
+  (0, eval)(fs.readFileSync(new URL('trivia.js', dir), 'utf8')); const seen = new Set();
+  for (const t of TRIVIA) for (const q of t.q) { assert.equal(q.length, 5); assert.equal(new Set(q.slice(1, 4)).size, 3, q[0]); assert.ok(q[4].endsWith('.') || q[4].endsWith('!') || q[4].endsWith('?')); assert.ok(!seen.has(q[0]), q[0]); seen.add(q[0]); }
+  assert.ok(seen.size >= 60);
+});
