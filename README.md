@@ -25,6 +25,13 @@ Kids PlayHouse is a small house of learning games for young children, with a new
 </tr>
 </table>
 
+### Bigger adventures
+
+<table><tr>
+<td width="120"><a href="https://squarelark.pages.dev/"><img src="site/links/squarelark.png" width="96" alt="Squarelark"></a></td>
+<td><b><a href="https://squarelark.pages.dev/">Squarelark</a></b><br>A bigger chess journey, with 15 worlds, a winding map and castle rewards. It has its own site and <a href="https://github.com/ashwin-patil/Squarelark">its own repository</a>; the home page links to it.</td>
+</tr></table>
+
 ## Put it on an iPad
 
 1. Open [kids-playhouse.pages.dev](https://kids-playhouse.pages.dev) in Safari and tap a game.
@@ -57,6 +64,8 @@ This makes a small working game in `games/word-garden`. Then:
 3. Build the game in `index.html` and `app.js`.
 
 The build adds the manifest, icons, offline cache and home page card for you.
+
+To link a bigger game that has its own site, add it to `site/links/links.json` and put its picture in `site/links/`.
 
 ## Layout
 

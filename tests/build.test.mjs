@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { build } from '../scripts/build.mjs';
+import { build, links } from '../scripts/build.mjs';
 
 const dist = fs.mkdtempSync(path.join(os.tmpdir(), 'games-')), all = build(dist);
 test.after(() => fs.rmSync(dist, { recursive: true, force: true }));
@@ -17,3 +17,4 @@ for (const g of all) test(`${g.id} is installable and works offline`, () => {
   assert.ok(!/<script(?![^>]*\bsrc=)[^>]*>/.test(html), 'inline scripts are blocked by the security policy: move them to a file');
 });
 test('the home page lists every game', () => { const h = fs.readFileSync(path.join(dist, 'index.html'), 'utf8'); for (const g of all) assert.ok(h.includes(`href="${g.id}/"`)); });
+test('the home page links to the bigger games, with their pictures', () => { const h = fs.readFileSync(path.join(dist, 'index.html'), 'utf8'); for (const g of links()) { assert.match(g.url, /^https:\/\//); assert.ok(h.includes(`href="${g.url}"`)); assert.ok(fs.existsSync(path.join(dist, 'links', g.icon))); } assert.ok(!h.includes('<!-- ')); });

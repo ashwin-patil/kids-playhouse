@@ -60,12 +60,17 @@ function buildGame(g, dist) {
   return { ...g, version, files: files.length, kb: Math.round(files.reduce((n, f) => n + fs.statSync(path.join(out, f)).size, 0) / 1024) };
 }
 
+// bigger games that live on their own sites; the home page links to them (site/links/links.json)
+export const links = () => JSON.parse(fs.readFileSync(p('site/links/links.json'), 'utf8'));
+
 export function build(dist = p('dist')) {
   fs.rmSync(dist, { recursive: true, force: true }); fs.mkdirSync(dist, { recursive: true });
   const all = games().map(g => buildGame(g, dist));
   fs.cpSync(p('site'), dist, { recursive: true }); fs.cpSync(p('shared/fonts'), path.join(dist, 'fonts'), { recursive: true });
   const cards = all.map(g => `<a class="game" href="${g.id}/" style="--c:${esc(g.themeColor)}"><img src="${g.id}/icons/icon-512.png" width="512" height="512" alt=""><span><b>${esc(g.name)}</b><i>${esc(g.description)}</i>${g.ages ? `<small>Ages ${esc(g.ages)}</small>` : ''}</span></a>`).join('\n');
-  const home = path.join(dist, 'index.html'); fs.writeFileSync(home, fs.readFileSync(home, 'utf8').replace('<!-- GAMES -->', () => cards));
+  const big = links().map(g => `<a class="game big" href="${esc(g.url)}" style="--c:${esc(g.color)}"><img src="links/${esc(g.icon)}" width="512" height="512" alt=""><span><b>${esc(g.name)}</b><i>${esc(g.description)}</i>${g.ages ? `<small>Ages ${esc(g.ages)}</small>` : ''}</span></a>`).join('\n');
+  const home = path.join(dist, 'index.html'); fs.writeFileSync(home, fs.readFileSync(home, 'utf8').replace('<!-- GAMES -->', () => cards).replace('<!-- LINKS -->', () => big));
+  fs.rmSync(path.join(dist, 'links/links.json'));
   return all;
 }
 
