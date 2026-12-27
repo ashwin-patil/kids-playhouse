@@ -25,7 +25,7 @@
       B[i].classList.add('sel'); for (const z of o.dests(i)) if (B[z]) B[z].classList.add(api.pos.b[z] ? 'cap' : 'dot');
     };
     api.arrow = (a, z, col = '#D9402F') => { const [x1, y1] = api.xy(a), [x2, y2] = api.xy(z), d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d, ex = x2 - ux * 34, ey = y2 - uy * 34; over.innerHTML += `<path d="M${x1 + ux * 30} ${y1 + uy * 30}L${ex} ${ey}" stroke="${col}" stroke-width="15" stroke-linecap="round" opacity=".85"/><path d="M${x2 - ux * 8} ${y2 - uy * 8}L${ex - uy * 24} ${ey + ux * 24}L${ex + uy * 24} ${ey - ux * 24}Z" fill="${col}" opacity=".95"/>`; };
-    api.slide = (a, z, ms = 260) => { const p = B[z] && B[z].querySelector('.pc'); if (!p || CALM.matches) return Promise.resolve(); const w = B[z].offsetWidth, dx = (a % 8 - z % 8) * w, dy = ((a >> 3) - (z >> 3)) * w; B[z].classList.add('fly'); return p.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: 'none' }], { duration: ms, easing: 'cubic-bezier(.3,.7,.3,1)' }).finished.catch(() => { }).then(() => B[z].classList.remove('fly')); };
+    api.slide = (a, z, ms = 260) => { const p = B[z] && B[z].querySelector('.pc'); if (!p || CALM.matches) return Promise.resolve(); const w = B[z].offsetWidth, dx = (a % 8 - z % 8) * w, dy = ((a >> 3) - (z >> 3)) * w; B[z].classList.add('fly'); const an = p.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: 'none' }], { duration: ms, easing: 'cubic-bezier(.3,.7,.3,1)' }); return Promise.race([an.finished.catch(() => { }), new Promise(r => setTimeout(r, ms + 400))]).then(() => B[z].classList.remove('fly')); };
     api.set = (pos, a, z, ms) => { api.pos = pos; api.select(-1); api.draw(); return a >= 0 && a !== z ? api.slide(a, z, ms) : Promise.resolve(); };
     api.wobble = i => { const b = B[i]; if (!b) return; b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 500); };
     // --- input: tap-tap or drag. Keyboard: Tab + Enter, or arrow keys.
@@ -38,28 +38,25 @@
       o.onTap && o.onTap(i);
     };
     let g = null;
-    const at = e => { const r = box.getBoundingClientRect(), w = r.width / n, f = Math.floor((e.clientX - r.left) / w), y = Math.floor((e.clientY - r.top) / w); return f < 0 || y < 0 || f >= n || y >= n ? -1 : (y + 8 - n) * 8 + f; };
-    box.addEventListener('pointerdown', e => {
-      if (e.button || api.off || g) return; const i = at(e); if (i < 0) return;
-      const target = api.sel >= 0 && o.dests(api.sel).includes(i);
-      g = { i, x: e.clientX, y: e.clientY, id: e.pointerId, was: api.sel === i, own: can(i) && !target }; if (g.own && !g.was) api.select(i);
-      if (g.own) { try { box.setPointerCapture(e.pointerId); } catch (_) { } }
-    });
-    box.addEventListener('pointermove', e => {
-      if (!g || !g.own || e.pointerId !== g.id) return; const dx = e.clientX - g.x, dy = e.clientY - g.y;
-      if (!g.drag && Math.hypot(dx, dy) < 7) return; const p = B[g.i].querySelector('.pc'); if (!p) return;
-      if (!g.drag) { g.drag = true; if (api.sel !== g.i) api.select(g.i); B[g.i].classList.add('fly'); } p.style.transform = `translate(${dx}px,${dy}px) scale(1.15)`;
-    });
-    const end = e => {
-      if (!g || e.pointerId !== g.id) return; const q = g; g = null;
-      if (q.drag) {
-        const p = B[q.i].querySelector('.pc'); if (p) p.style.transform = ''; B[q.i].classList.remove('fly'); const z = e.type === 'pointercancel' ? -1 : at(e);
-        if (z >= 0 && z !== q.i) { if (o.dests(q.i).includes(z)) { api.select(-1); return o.onMove(q.i, z, true); } api.wobble(q.i); o.onBad && o.onBad(z); }
-        return;
+    const at = p => { const r = box.getBoundingClientRect(), w = r.width / n, f = Math.floor((p.x - r.left) / w), y = Math.floor((p.y - r.top) / w); return f < 0 || y < 0 || f >= n || y >= n ? -1 : (y + 8 - n) * 8 + f; };
+    const drop = q => { const p = B[q.i].querySelector('.pc'); if (p) p.style.transform = ''; B[q.i].classList.remove('fly'); };
+    G.Press(box, {
+      down(p) {
+        if (g && g.drag) drop(g); g = null; if (api.off || !box.isConnected) return false; const i = at(p); if (i < 0) return false;
+        const target = api.sel >= 0 && o.dests(api.sel).includes(i); g = { i, x: p.x, y: p.y, was: api.sel === i, own: can(i) && !target }; if (g.own && !g.was) api.select(i);
+      },
+      move(p) {
+        if (!g || !g.own || api.off) return; const dx = p.x - g.x, dy = p.y - g.y;
+        if (!g.drag && Math.hypot(dx, dy) < 10) return; const c = B[g.i].querySelector('.pc'); if (!c) return;
+        if (!g.drag) { g.drag = true; if (api.sel !== g.i) api.select(g.i); B[g.i].classList.add('fly'); } c.style.transform = `translate(${dx}px,${dy}px) scale(1.15)`;
+      },
+      up(p, off) {
+        if (!g) return; const q = g; g = null; if (q.drag) drop(q); if (off || api.off || !box.isConnected) return; const z = at(p);
+        if (q.drag) { if (z >= 0 && z !== q.i) { if (o.dests(q.i).includes(z)) { api.select(-1); return o.onMove(q.i, z, true); } api.wobble(q.i); o.onBad && o.onBad(z); } return; }
+        if (q.own) { if (q.was) api.select(-1); return; }
+        const w = box.getBoundingClientRect().width / n; if (z === q.i || Math.hypot(p.x - q.x, p.y - q.y) < w * .45) tap(q.i);   // little fingers slide a bit: the square they started on counts
       }
-      if (e.type === 'pointercancel') return; if (q.own) { if (q.was) api.select(-1); return; } if (at(e) === q.i) tap(q.i);
-    };
-    box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
+    });
     box.addEventListener('click', e => { const b = e.target.closest('button'); if (b && e.detail === 0) tap(+b.dataset.i); });
     box.addEventListener('keydown', e => { const d = { ArrowUp: -8, ArrowDown: 8, ArrowLeft: -1, ArrowRight: 1 }[e.key], b = e.target.closest('button'); if (!d || !b) return; const t = B[+b.dataset.i + d]; if (t && !(Math.abs(d) === 1 && +b.dataset.i >> 3 !== (+b.dataset.i + d) >> 3)) { t.focus(); e.preventDefault(); } });
     api.draw(); return api;
@@ -83,14 +80,19 @@
     let s = 0, cur = 0, down = false, fin = false; const step = t.glyph ? 1.5 : 8;
     const place = () => { const p = inks[s].getPointAtLength(cur), q = inks[s].getPointAtLength(Math.min(len[s], cur + step)); inks[s].style.visibility = cur > 0 ? 'visible' : 'hidden'; inks[s].style.strokeDashoffset = len[s] - cur; const a = t.glyph && cur < len[s] - step ? Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI : 0; mover.setAttribute('transform', `translate(${p.x} ${p.y}) rotate(${a})`); };
     const adv = () => { place(); if (cur >= len[s] - step * 1.2) { cur = len[s]; place(); if (s < strokes.length - 1) { s++; cur = 0; down = false; place(); } else if (!fin) { fin = true; mover.classList.add('hop'); done(); } } };
-    const pt = e => { const r = S.getBoundingClientRect(), k = (t.glyph ? 100 : t.n * 100) / r.width; return [(e.clientX - r.left) * k, (e.clientY - r.top) * k]; };
-    const go = e => {
-      if (!down || fin) return; const [x, y] = pt(e); let best = -1, bd2 = near; const lim = Math.min(len[s], cur + (t.glyph ? 22 : 130));
+    const pt = p => { const r = S.getBoundingClientRect(), k = (t.glyph ? 100 : t.n * 100) / r.width; return [(p.x - r.left) * k, (p.y - r.top) * k]; };
+    let was = null;
+    const go = (x, y) => {
+      if (!down || fin) return; let best = -1, bd2 = near; const lim = Math.min(len[s], cur + (t.glyph ? 22 : 130));
       for (let l = cur; l <= lim; l += step) { const p = inks[s].getPointAtLength(l), d = Math.hypot(p.x - x, p.y - y); if (d <= bd2) { bd2 = d; best = l; } }
       if (best > cur) { cur = best; adv(); }
     };
-    S.addEventListener('pointerdown', e => { down = true; try { S.setPointerCapture(e.pointerId); } catch (_) { } go(e); e.preventDefault(); });
-    S.addEventListener('pointermove', e => { const l = e.getCoalescedEvents ? e.getCoalescedEvents() : []; (l.length ? l : [e]).forEach(go); }); S.addEventListener('pointerup', () => down = false); S.addEventListener('pointercancel', () => down = false);
+    G.Press(S, {
+      trace: 1,
+      down(p) { down = true; was = pt(p); go(...was); },
+      move(p) { const q = pt(p), k = was ? Math.min(12, Math.ceil(Math.hypot(q[0] - was[0], q[1] - was[1]) / (near / 2))) : 1; for (let i = 1; i <= k; i++) go(was ? was[0] + (q[0] - was[0]) * i / k : q[0], was ? was[1] + (q[1] - was[1]) * i / k : q[1]); was = q; },   // fill in the gaps of a fast finger
+      up() { down = false; was = null; }, tap() { nudge(); }
+    });
     const nudge = () => { if (!fin) { cur = Math.min(len[s], cur + len[s] / 5); adv(); } };
     S.addEventListener('keydown', e => { if (['ArrowRight', 'Enter', ' '].includes(e.key)) { nudge(); e.preventDefault(); } });
     place(); return { nudge };
