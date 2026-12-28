@@ -8,6 +8,8 @@ Plain HTML, CSS and JavaScript. No framework, bundler or runtime dependency. Kee
 - Put code in `shared/` only when two games use it. Changing `shared/chess/` affects both chess games, so test both.
 - No inline `<script>` and no files from other sites. The security policy in `site/_headers` blocks both, and other sites fail offline.
 - All games share one origin. Start every localStorage key with the game's id. The chess games use `chessfriends1` and `chessfriendsquest1`: do not rename them, or children lose their progress. New fields need defaults for old saves.
+- Fingers go through `Press` (`shared/touch/press.js`), never raw `pointerdown`: when a resting thumb slides, Android cancels the pointer events of every finger while buttons still click, so boards look dead. Anything a child waits for must finish even if an animation does not. After touching this, run `python tools/e2e/touch.py`.
+- Every game offers backup and restore in its grown-ups page and on its first start (`shared/backup/backup.js`). A new game needs both. The file format is `{ app, format, game, saved, data }`; old files must keep working.
 - `window.claude` exists only when a game runs as a Claude artifact. Always check for it.
 
 ## For the children (ages 5 to 7)

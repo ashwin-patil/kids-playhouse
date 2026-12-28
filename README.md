@@ -46,6 +46,8 @@ https://github.com/user-attachments/assets/125e709d-8d7e-43f2-8dbd-aecc72b849c7
 
 Each game gets its own icon. Progress stays on that device.
 
+**Before you remove a game or change tablets,** open **Me > For grown-ups** in each game and tap **Save a backup**. After installing again, tap **I have a backup** on the first screen and choose that file. Each game has its own file.
+
 ## Run it
 
 You need Node 20 or newer. There is nothing to install.
@@ -80,6 +82,8 @@ games/<id>/        one game: index.html, its scripts, game.json, icon.svg, icons
 shared/chess/      chess rules, board and characters used by both chess games
 shared/fonts/      Fredoka and Andika (open licenses included)
 shared/pwa/        the offline cache and its loader
+shared/touch/      taps, drags and tracing that survive a resting hand
+shared/backup/     save progress to a file and bring it back
 shared/voice/      plays the recordings in games/<id>/voice/
 site/              home page, 404 page, logo (site/brand/) and security headers
 scripts/           build, dev server, new game, icons, README pictures
@@ -106,7 +110,7 @@ Games then live at addresses such as `/chess-friends/` and `/bamboo-beats/`, and
 
 ## Good to know
 
-- **Progress is saved on each device**, in the browser. It does not sync between devices, and clearing site data erases it.
+- **Progress is saved on each device**, in the browser. It does not sync between devices, and clearing site data erases it. Each game can save a backup file and restore it.
 - **Changing the domain starts everyone from zero**, so pick the final domain before sharing links.
 - **Updates**: a changed game downloads in the background and shows the next time it is opened.
 - **Microphone**: only Bamboo Beats uses it, to hear a real drum, and only after a grown-up allows it. Sound is analyzed on the device and never recorded or sent. It needs https (or localhost).
