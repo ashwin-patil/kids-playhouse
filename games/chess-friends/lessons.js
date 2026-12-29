@@ -18,6 +18,7 @@
   };
   // ---- task builders ----
   function trace(r, p, n = 5, k = 3) {
+    if (p === 'N') k = 1;   // one clear L per trail: two steps, turn, one step
     for (; ;) {
       const s = C.empty(); let cur = p === 'P' ? 48 + ri(r, n) : one(r, C.squares(n)); const start = cur, d = [[cur % 8, cur >> 3]], ends = [cur]; let ok = true;
       for (let j = 0; j < k && ok; j++) {
