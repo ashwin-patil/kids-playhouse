@@ -14,9 +14,9 @@ Kids PlayHouse is a small house of learning games for young children, with a new
 
 ## Watch the film
 
-Why a dad builds these games, and what is in every room (2 minutes, with sound).
+Why a dad builds these games, how they were made, and a look at real play in each one (under 3 minutes, with sound).
 
-https://github.com/user-attachments/assets/125e709d-8d7e-43f2-8dbd-aecc72b849c7
+https://github.com/user-attachments/assets/556a8456-2e18-4a61-bb70-a107c86b8ac2
 
 ## The games
 
